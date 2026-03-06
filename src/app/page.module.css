@@ -1,0 +1,69 @@
+/* page.module.css */
+
+.pageContainer {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: var(--background, #f9fafb);
+  font-family: var(--font-sans, 'Inter', Arial, sans-serif);
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  max-width: 400px;
+}
+
+.inputText {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--border-color, #e5e7eb);
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  background: var(--input-bg, #fff);
+  color: var(--text-color, #111827);
+  transition: border-color 0.2s;
+}
+
+.inputText:focus {
+  outline: none;
+  border-color: var(--primary, #6366f1);
+  box-shadow: 0 0 0 2px var(--primary-light, #a5b4fc);
+}
+
+.submitButton {
+  padding: 0.75rem 2rem;
+  background: var(--primary, #6366f1);
+  color: #fff;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.submitButton:hover,
+.submitButton:focus {
+  background: var(--primary-dark, #4f46e5);
+}
+
+.outputArea {
+  margin-top: 2rem;
+  width: 100%;
+  max-width: 400px;
+  min-height: 120px;
+  padding: 1rem;
+  border: 1px solid var(--border-color, #e5e7eb);
+  border-radius: 0.5rem;
+  background: var(--output-bg, #f3f4f6);
+  color: var(--text-color, #111827);
+  font-size: 1rem;
+  resize: vertical;
+  box-sizing: border-box;
+}
